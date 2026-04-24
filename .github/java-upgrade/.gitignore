@@ -1,0 +1,4 @@
+target/
+*.jtl
+jmeter.log
+report/

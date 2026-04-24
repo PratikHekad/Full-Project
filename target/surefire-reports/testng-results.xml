@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-04-23T11:41:35 IST" name="Hybrid Suite" finished-at="2026-04-23T11:41:59 IST" duration-ms="23292">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:ui.runners.TestRunner@131774fe]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2026-04-23T11:41:35 IST" name="UI Tests" finished-at="2026-04-23T11:41:55 IST" duration-ms="20063">
+      <class name="ui.runners.TestRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:ui.runners.TestRunner@131774fe]" started-at="2026-04-23T11:41:35 IST" name="setUpClass" finished-at="2026-04-23T11:41:36 IST" duration-ms="424" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@405603b6]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:ui.runners.TestRunner@131774fe]" started-at="2026-04-23T11:41:36 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-04-23T11:41:55 IST" duration-ms="19606" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Valid Login"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Login Test"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:ui.runners.TestRunner@131774fe]" started-at="2026-04-23T11:41:55 IST" name="tearDownClass" finished-at="2026-04-23T11:41:55 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- ui.runners.TestRunner -->
+    </test> <!-- UI Tests -->
+    <test started-at="2026-04-23T11:41:56 IST" name="API Tests" finished-at="2026-04-23T11:41:59 IST" duration-ms="3184">
+      <class name="api.tests.APITest">
+        <test-method is-config="true" signature="setupRestAssured()[pri:0, instance:api.tests.APITest@515c6049]" started-at="2026-04-23T11:41:35 IST" name="setupRestAssured" finished-at="2026-04-23T11:41:35 IST" duration-ms="740" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupRestAssured -->
+        <test-method signature="createPost()[pri:0, instance:api.tests.APITest@515c6049]" started-at="2026-04-23T11:41:56 IST" name="createPost" finished-at="2026-04-23T11:41:58 IST" duration-ms="2668" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createPost -->
+        <test-method signature="getUsers()[pri:0, instance:api.tests.APITest@515c6049]" started-at="2026-04-23T11:41:58 IST" name="getUsers" finished-at="2026-04-23T11:41:59 IST" duration-ms="511" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getUsers -->
+      </class> <!-- api.tests.APITest -->
+    </test> <!-- API Tests -->
+  </suite> <!-- Hybrid Suite -->
+</testng-results>
