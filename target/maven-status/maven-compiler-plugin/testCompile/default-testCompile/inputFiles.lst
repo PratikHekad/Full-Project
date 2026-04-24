@@ -1,8 +1,8 @@
-D:\capgemini\pratik-dilip-hekad\Module07\hybrid-automation-Project\src\test\java\api\base\BaseAPITest.java
-D:\capgemini\pratik-dilip-hekad\Module07\hybrid-automation-Project\src\test\java\api\tests\APITest.java
-D:\capgemini\pratik-dilip-hekad\Module07\hybrid-automation-Project\src\test\java\ui\hooks\Hooks.java
-D:\capgemini\pratik-dilip-hekad\Module07\hybrid-automation-Project\src\test\java\ui\pages\LoginPage.java
-D:\capgemini\pratik-dilip-hekad\Module07\hybrid-automation-Project\src\test\java\ui\runners\TestRunner.java
-D:\capgemini\pratik-dilip-hekad\Module07\hybrid-automation-Project\src\test\java\ui\stepdefinitions\LoginSteps.java
-D:\capgemini\pratik-dilip-hekad\Module07\hybrid-automation-Project\src\test\java\ui\utils\DriverFactory.java
-D:\capgemini\pratik-dilip-hekad\Module07\hybrid-automation-Project\src\test\java\ui\utils\ExcelUtil.java
+D:\CAp\hybrid-automation-Project\src\test\java\api\base\BaseAPITest.java
+D:\CAp\hybrid-automation-Project\src\test\java\api\tests\APITest.java
+D:\CAp\hybrid-automation-Project\src\test\java\ui\hooks\Hooks.java
+D:\CAp\hybrid-automation-Project\src\test\java\ui\pages\LoginPage.java
+D:\CAp\hybrid-automation-Project\src\test\java\ui\runners\TestRunner.java
+D:\CAp\hybrid-automation-Project\src\test\java\ui\stepdefinitions\LoginSteps.java
+D:\CAp\hybrid-automation-Project\src\test\java\ui\utils\DriverFactory.java
+D:\CAp\hybrid-automation-Project\src\test\java\ui\utils\ExcelUtil.java

@@ -1,63 +1,47 @@
 pipeline {
     agent any
 
-    tools {
-        maven 'Maven'  // Assuming Maven is configured in Jenkins Global Tool Configuration
-        jdk 'JDK11'    // Assuming JDK is configured
+
+    environment {
+        JMETER_HOME = "D:\\Capgemini\\ApacheJemter\\apache-jmeter-5.6.3"
     }
 
     stages {
-        stage('Checkout') {
+
+        stage('Checkout Code') {
             steps {
-                checkout scm
+                git branch: 'main', url: 'https://github.com/PratikHekad/Full-Project.git'
             }
         }
 
-        stage('Build') {
+        stage('Build Project') {
             steps {
                 bat 'mvn clean compile'
             }
         }
 
-        stage('Start Selenium Grid') {
+        stage('Verify Selenium Server') {
             steps {
-                dir('grid') {
-                    bat 'docker-compose up -d'
-                }
+                echo 'Checking Selenium Grid on localhost...'
+                bat 'curl http://localhost:4444/status'
             }
         }
 
-        stage('Run API Tests') {
+        stage('Run Tests') {
             steps {
-                bat 'mvn test -Dtest=api.tests.APITest'
+                bat 'mvn test'
             }
         }
 
-        stage('Run UI Tests') {
+        stage('Run JMeter Test') {
             steps {
-                bat 'mvn test -Dtest=ui.runners.TestRunner'
-            }
-        }
-
-        stage('Run JMeter Tests') {
-            steps {
-                // Assuming JMeter is installed and in PATH
-                bat 'jmeter -n -t jmeter-tests\\API_Test.jmx -l jmeter-tests\\results\\api_results.jtl'
-                bat 'jmeter -n -t jmeter-tests\\HTTP_Request.jmx -l jmeter-tests\\results\\http_results.jtl'
-            }
-        }
-
-        stage('Stop Selenium Grid') {
-            steps {
-                dir('grid') {
-                    bat 'docker-compose down'
-                }
+                bat '%JMETER_HOME%\\bin\\jmeter.bat -n -t jmeter/testplans/get_test.jmx -l jmeter/results/result.jtl'
             }
         }
 
         stage('Generate Allure Report') {
             steps {
-                bat 'mvn allure:report'
+                bat 'allure generate allure-results --clean -o allure-report'
             }
         }
 
@@ -69,11 +53,11 @@ pipeline {
     }
 
     post {
-        always {
-            // Clean up if needed
-            dir('grid') {
-                bat 'docker-compose down'  // In case of failure
-            }
+        success {
+            echo 'Build SUCCESS 🚀'
+        }
+        failure {
+            echo 'Build FAILED ❌'
         }
     }
 }
